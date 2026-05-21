@@ -1,0 +1,23 @@
+{
+  "case": 3,
+  "H2_vol_pct": 20.0,
+  "H2_velocity_ms": 20.48,
+  "c_target": 0.0264,
+  "c_outlet": 0.025759274663530587,
+  "c_error_pct": 2.426989910868989,
+  "I_M_outlet": 0.9570146835590316,
+  "COV_outlet": 0.26435434517825845,
+  "L95_mm": 715.7534246575344,
+  "L95_D": 8.94691780821918,
+  "delta_P_Pa": 37.0,
+  "validation_pass": true,
+  "grid_NR_NZ": [
+    80,
+    220
+  ],
+  "D_turb_base": 0.0005,
+  "D_turb_cavity": 0.006,
+  "C_swirl": 12.0,
+  "runtime_s": 0.010158777236938477,
+  "reference": "Liu et al. (2025) Int. J. Hydrogen Energy 151817"
+}
